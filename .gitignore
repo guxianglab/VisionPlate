@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.env
+.venv
+
+# Models and Weights
+*.pt
+*.pth
+*.onnx
+*.weights
+*.engine
+hubconf.py
+
+# Data and Media (Large files)
+*.mp4
+*.MP4
+*.avi
+*.mkv
+*.mov
+*.zip
+*.tar.gz
+*.rar
+
+# Project specific
+outputs/
+test_outputs/
+test-image.png
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

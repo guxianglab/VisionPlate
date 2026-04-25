@@ -1,0 +1,30 @@
+video:
+  sample_fps: 3          # 每秒抽取帧数
+  resize_width: 1280     # 检测时缩放宽度 (节省计算)
+
+vehicle_detection:
+  model: yolov8n.pt
+  confidence_threshold: 0.35
+  classes: [2, 5, 7]     # COCO: car=2, bus=5, truck=7
+
+tracking:
+  tracker: bytetrack.yaml
+  max_lost_frames: 30
+
+plate_recognition:
+  engine: paddleocr
+  confidence_threshold: 0.6
+  lang: ch
+  use_gpu: false
+
+dedup:
+  merge_same_plate: true
+  min_plate_votes: 2
+  time_merge_threshold: 10  # 秒，同一车牌在此时间内视为同一辆车
+
+output:
+  save_vehicle_image: true
+  save_plate_image: true
+  export_csv: true
+  export_json: true
+  export_long_image: true
